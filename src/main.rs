@@ -14,14 +14,27 @@ async fn main() -> Result<()> {
     use rjay_portfolio::app::*;
 
     let conf = get_configuration(None).context("Failed to load Leptos server configuration")?;
-    let addr = conf.leptos_options.site_addr;
-    let leptos_options = conf.leptos_options;
+    let mut leptos_options = conf.leptos_options;
+
+    // Read environment variables
+    let port = std::env::var("PORT").unwrap_or_else(|_| "3000".to_string());
+    let host = std::env::var("HOST").unwrap_or_else(|_| "0.0.0.0".to_string());
+
+    // Build address
+    let addr_str = format!("{host}:{port}");
+
+    // Override site address
+    if let Ok(parsed_addr) = addr_str.parse() {
+        leptos_options.site_addr = parsed_addr;
+    }
+
+    let addr = leptos_options.site_addr;
     // Generate the list of routes in your Leptos App
     let routes = generate_route_list(App);
 
     // A configured origin avoids publishing invented deployment URLs.
-    let origin = site_origin(std::env::var_os("SITE_ORIGIN"))?;
-    let escaped_origin = origin
+    let origin = site_origin(std::env::var_os("SITE_ORIGIN"))
+    .unwrap_or_else(|_| "http://localhost:3000".into());    let escaped_origin = origin
         .replace('&', "&amp;")
         .replace('<', "&lt;")
         .replace('>', "&gt;")
