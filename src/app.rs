@@ -106,8 +106,6 @@ fn Hero() -> impl IntoView {
             <div class="hero-copy">
                 <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>"OPEN TO OPPORTUNITIES"</p>
                 <p class="hero-role">"Rust Engineer / Open-Source Builder"</p>
-                <h1 id="hero-title">"Engineering"<br/>"the layers"<br/><em>"underneath."</em></h1>
-                <p class="hero-intro">"I’m Rjay Solamo. I build "<strong>"Rust systems"</strong>", developer tools, and blockchain infrastructure — with a focus on correctness, performance, and thoughtful engineering."</p>
                 <h1 id="hero-title">"Building Reliable"<br/>"Systems &"<br/><em>"Developer Tools."</em></h1>
                 <p class="hero-intro">"I’m Rjay Solamo, a Rust-focused software engineer building developer tools, backend systems, and blockchain infrastructure. I contribute to open source and work across the systems behind reliable software."</p>
                 <div class="hero-actions">
