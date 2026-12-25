@@ -127,29 +127,6 @@ pub const COMMUNITIES: &[(&str, &str)] = &[
     ("peaq Philippines", "Ambassador & ecosystem participation"),
 ];
 
-pub const FOCUS: &[(&str, &str)] = &[
-    (
-        "Zero-Knowledge",
-        "Privacy-preserving computation and proof systems.",
-    ),
-    (
-        "MPC",
-        "Secure multi-party computation and distributed cryptographic protocols.",
-    ),
-    (
-        "Blockchain Infrastructure",
-        "Reliable systems for decentralized applications.",
-    ),
-    (
-        "Rust",
-        "High-performance backend and blockchain infrastructure.",
-    ),
-    (
-        "Smart Contract Security",
-        "Safer contract architecture and verification.",
-    ),
-];
-
 // Matches the owner's existing rjay/data/achievements.ts records.
 // These are owner-listed placements, not independently verified event results.
 pub const ACHIEVEMENTS: &[(&str, &str, &[&str])] = &[
