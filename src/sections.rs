@@ -33,7 +33,7 @@ pub(crate) fn OpenSource() -> impl IntoView {
         <section id="open-source" class="section container" aria-labelledby="open-source-title">
             <div class="section-top"><div><SectionHeading number="03" label="Open-Source Contributions" title="Work Beyond My Repositories" id="open-source-title"/><p class="section-description">"Selected contributions to projects maintained by other teams. These are separate from my personal projects."</p></div><a class="button secondary" href=GITHUB>"@rjaysolamo ↗"</a></div>
             <div class="repository-grid">{CONTRIBUTIONS.iter().map(|(project, description, status, url)| view! {
-                <article class="repository"><div><h3><a href=url>{*project}<span aria-hidden="true">" ↗"</span></a></h3><span class="repository-icon" aria-hidden="true">"{ }"</span></div><p>{*description}</p><span class="repo-language">{*status}</span></article>
+                <article class="repository"><div><h3><a href=*url>{*project}<span aria-hidden="true">" ↗"</span></a></h3><span class="repository-icon" aria-hidden="true">"{ }"</span></div><p>{*description}</p><span class="repo-language">{*status}</span></article>
             }).collect_view()}</div>
             
         </section>
@@ -44,7 +44,7 @@ pub(crate) fn OpenSource() -> impl IntoView {
 pub(crate) fn ExperienceSection() -> impl IntoView {
     view! {
         <section id="experience" class="section experience-section" aria-labelledby="experience-title"><div class="container">
-            <SectionHeading number="04" label="Experience" title="Roles & Contributions" id="experience-title"/>
+            <SectionHeading number="04" label="Experience" title="Experience & Community" id="experience-title"/>
             <p class="section-description">"Rust infrastructure, smart contracts, and building with the developer community. Role descriptions supplied by Rjay; only supplied dates are shown."</p>
             <div class="experience-list">{EXPERIENCE.iter().map(|experience| view! {
                 <article class="experience-row"><div class="experience-date"><span class="kind">{experience.kind}</span><p>{experience.date}</p>{(!experience.location.is_empty()).then(|| view! { <p>{experience.location}</p> })}</div><div><h3>{experience.role}<span>" — "{experience.organization}</span></h3><p>{experience.description}</p></div></article>
