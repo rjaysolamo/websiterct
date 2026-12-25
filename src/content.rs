@@ -66,18 +66,6 @@ pub const PROJECTS: &[Project] = &[
         repository: Some("https://github.com/rjaysolamo/patingog"),
         related_source: None, demo: None, visual: "credential",
     },
-    Project {
-        name: "Alimango",
-        category: "Systems Infrastructure",
-        description: "A Rust-based over-the-air update engine exploring reliable application and system update workflows.",
-        features: &["Rust-native update tooling", "Update lifecycle design", "Reliability and failure handling", "Systems-oriented architecture"],
-        stack: &["Rust", "Systems Engineering"],
-        status: "In Development",
-        note: "Project scope and implementation are evolving; consult the repository for current capabilities.",
-        repository: Some("https://github.com/rjaysolamo/Alimango"),
-        related_source: None, demo: None, visual: "reputation",
-    },
-];
 
 pub struct Experience {
     pub role: &'static str,
