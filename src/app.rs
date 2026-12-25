@@ -69,7 +69,7 @@ fn Header() -> impl IntoView {
 #[component]
 fn Home() -> impl IntoView {
         #[cfg(feature = "hydrate")]
-        on_mount(crate::motion::start);
+        Effect::new(|_| crate::motion::start());
     view! {
         <Title text="Racker Joy Jugalbot — Rust Engineer & Open-Source Builder"/>
         <Meta name="description" content="Racker Joy Jugalbot is a Rust engineer in Davao City, Philippines. Explore his personal software projects and open-source contributions."/>
