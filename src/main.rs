@@ -33,7 +33,9 @@ async fn main() -> Result<()> {
     let routes = generate_route_list(App);
 
     // A configured origin avoids publishing invented deployment URLs.
-    let origin = site_origin(std::env::var_os("SITE_ORIGIN"))
+    let origin = site_origin(
+        std::env::var_os("SITE_ORIGIN").or_else(|| std::env::var_os("RENDER_EXTERNAL_URL")),
+    )
         .unwrap_or_else(|_| "http://localhost:3000".into());
     let escaped_origin = origin
         .replace('&', "&amp;")
