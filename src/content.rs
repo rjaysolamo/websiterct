@@ -80,11 +80,11 @@ pub struct Experience {
 pub const EXPERIENCE: &[Experience] = &[
     Experience {
         role: "Rust Developer",
-        organization: "Tekkio",
-        kind: "Development",
-        date: "Dates not supplied",
-        location: "",
-        description: "Rust backend systems, CLI development, node configuration, node logging, and statistics and query systems. Infrastructure and node-related development.",
+        organization: "Tekkio, LLC.",
+        kind: "Full-time · Development",
+        date: "August 2025 – January 2026 · 6 months",
+        location: "United States",
+        description: "Developed Rust backend infrastructure and CLI tooling for node operations, including node configuration, logging and monitoring, system statistics, and query-related functionality.",
     },
     Experience {
         role: "Smart Contract Developer",
