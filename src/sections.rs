@@ -1,3 +1,7 @@
+use crate::app::{ProjectCard, SectionHeading};
+use crate::content::*;
+use leptos::prelude::*;
+
 #[component]
 pub(crate) fn About() -> impl IntoView {
     view! {
