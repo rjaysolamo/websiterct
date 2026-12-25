@@ -82,6 +82,17 @@ body { font-size:16px; }
   .visual-top,.footer-bottom { font-size:11px; }
   .footer-top p,.footer nav { font-size:13px; }
 }
+/* About section: stronger hierarchy, comfortable reading size, and restrained accent highlights. */
+.about-copy { max-width:780px; font-size:17px; line-height:1.95; color:#c4cdc2; }
+.about-copy p { margin:0 0 22px; }
+.about-copy .about-lead { max-width:760px; margin:0 0 30px; color:var(--text); font-size:clamp(22px,2.35vw,30px); line-height:1.55; letter-spacing:-.035em; }
+.about-highlight { color:var(--green); font-weight:650; text-decoration:underline; text-decoration-color:rgba(187,217,162,.28); text-decoration-thickness:1px; text-underline-offset:4px; }
+.about-highlight-warm { color:var(--rust); font-weight:650; }
+@media(max-width:760px) {
+  .about-copy { font-size:16px; line-height:1.9; }
+  .about-copy p { margin-bottom:19px; }
+  .about-copy .about-lead { font-size:clamp(20px,6vw,25px); line-height:1.55; margin-bottom:24px; }
+}
 "#);
     // A content version prevents browsers reusing CSS from an older deployment.
     let mut version = std::collections::hash_map::DefaultHasher::new();
