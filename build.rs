@@ -32,7 +32,7 @@ body { background:radial-gradient(ellipse at 78% 4%,rgba(187,217,162,.075),trans
 .section h2 { font-size:clamp(34px,4vw,54px);letter-spacing:-.06em;line-height:1.08; }
 .section-top { align-items:end;gap:28px; }.section-description { max-width:690px; }
 .projects { gap:24px; }
-.project-card,.repository,.achievement,.principle,.developer-dashboard { border-color:var(--line);border-radius:7px;background:rgba(21,28,23,.78); }
+.project-card,.repository { border-color:var(--line);border-radius:7px;background:rgba(21,28,23,.78); }
 .project-card { overflow:hidden;transition:transform .25s ease,border-color .25s ease,background .25s ease; }
 .project-card:hover { transform:translateY(-4px);border-color:rgba(187,217,162,.55);background:#172119; }
 .project-visual { min-height:190px;background-color:#151e18; }
