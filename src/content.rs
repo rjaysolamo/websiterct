@@ -132,6 +132,16 @@ pub const SKILLS: &[SkillGroup] = &[
     },
 ];
 
+// The discrete marks communicate self-described categories, never measured scores.
+pub const DASHBOARD: &[(&str, &str, u8)] = &[
+    ("Rust", "Primary", 4),
+    ("Solidity", "Strong", 3),
+    ("TypeScript", "Primary · project work", 4),
+    ("Web3", "Primary", 4),
+    ("Smart Contracts", "Strong", 3),
+    ("Cryptography", "Working Knowledge", 2),
+];
+
 pub const PRINCIPLES: &[(&str, &str)] = &[
     (
         "Security First",
