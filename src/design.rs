@@ -525,17 +525,19 @@ const RULES: &[Rule] = &[
         ".hero-portrait",
         &[
             (Display, "flex"),
-            (AlignItems, "center"),
-            (Gap, "22px"),
+            (FlexDirection, "column"),
+            (AlignItems, "stretch"),
+            (Gap, "20px"),
             (Margin, "0 0 26px"),
         ],
     ),
     rule(
         ".portrait-frame",
         &[
-            (Width, "106px"),
-            (Padding, "5px"),
-            (Flex, "0 0 auto"),
+            (Width, "100%"),
+            (MaxWidth, "440px"),
+            (Padding, "7px"),
+            (Flex, "0 1 auto"),
             (Border, "1px solid #526448"),
             (BorderRadius, "4px"),
             (Background, "var(--panel)"),
@@ -554,20 +556,20 @@ const RULES: &[Rule] = &[
         ".hero-portrait figcaption > span:first-child",
         &[
             (Color, "var(--green)"),
-            (Font, "9px var(--mono)"),
-            (LetterSpacing, "1.2px"),
+            (Font, "11px var(--mono)"),
+            (LetterSpacing, "1.8px"),
         ],
     ),
     rule(
         ".hero-portrait p",
         &[
-            (FontSize, "19px"),
-            (LineHeight, "1.45"),
-            (MarginBlock, "9px"),
-            (LetterSpacing, "-.4px"),
+            (FontSize, "clamp(27px, 3vw, 40px)"),
+            (LineHeight, "1.18"),
+            (MarginBlock, "12px"),
+            (LetterSpacing, "-1.1px"),
         ],
     ),
-    rule(".hero-portrait .muted", &[(FontSize, "9px")]),
+    rule(".hero-portrait .muted", &[(FontSize, "11px")]),
     rule(
         ".panel-header",
         &[
