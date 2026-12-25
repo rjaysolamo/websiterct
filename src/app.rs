@@ -1,5 +1,4 @@
 use crate::content::{EMAIL, GITHUB, Project};
-use crate::observer::NetworkObserver;
 use crate::sections::*;
 use leptos::prelude::*;
 use leptos_meta::{Meta, MetaTags, Stylesheet, Title, provide_meta_context};
@@ -132,7 +131,6 @@ fn Hero() -> impl IntoView {
                     </div>
                     <div class="katang-capabilities"><span>"DETERMINISTIC TIME"</span><span>"TYPED MOTION"</span><span>"CROSS-PLATFORM"</span></div>
                 </article>
-                <NetworkObserver/>
             </div>
         </section>
         <div class="tech-strip"><div class="container"><span class="mono">"ENGINEERING TOOLKIT"</span>
