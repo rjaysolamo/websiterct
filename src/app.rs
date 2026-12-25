@@ -140,10 +140,26 @@ pub(crate) fn ProjectCard(project: Project, index: usize) -> impl IntoView {
             <div class=format!("project-visual {}", project.visual) aria-hidden="true">
                 <div class="visual-top"><span>{format!("PROJECT {:02}", index + 1)}</span><span>{project.category}</span></div>
                 {match project.visual {
-                    "payment" => view! { <div class="project-flow"><span>"WALLET"</span><i>"→"</i><strong>"SIGN"</strong><i>"→"</i><span>"RELAY"</span></div><p class="visual-caption">"OFFLINE INTENT / ONCHAIN SETTLEMENT"</p> }.into_any(),
-                    "credential" => view! { <div class="credential-art"><span>"CREDENTIAL / SUI"</span><b>"{ owner, issuer, proof }"</b><span>"ISSUE → VERIFY"</span></div> }.into_any(),
-                    "governance" => view! { <div class="project-flow"><span>"ELECTION"</span><i>"→"</i><strong>"VOTE"</strong><i>"→"</i><span>"STATE"</span></div><p class="visual-caption">"TRANSPARENT RULES / VERIFIABLE STATE"</p> }.into_any(),
-                    _ => view! { <div class="project-flow"><span>"WORK"</span><i>"→"</i><strong>"PROOF"</strong><i>"→"</i><span>"REPUTATION"</span></div><p class="visual-caption">"A CONCEPT FOR VERIFIABLE CONTRIBUTIONS"</p> }.into_any(),
+                    "reputation" => view! {
+                        <div class="project-flow"><span>"INSPECT"</span><i>"→"</i><strong>"PLAN"</strong><i>"→"</i><span>"VERIFY"</span></div>
+                        <p class="visual-caption">"REPOSITORY INTELLIGENCE / CONTROLLED ENGINEERING"</p>
+                    }.into_any(),
+                    "governance" => view! {
+                        <div class="project-flow"><span>"CHAIN DATA"</span><i>"→"</i><strong>"INDEX"</strong><i>"→"</i><span>"TRACE"</span></div>
+                        <p class="visual-caption">"ON-CHAIN ACTIVITY / INVESTIGATION CONTEXT"</p>
+                    }.into_any(),
+                    "payment" => view! {
+                        <div class="project-flow"><span>"CORE"</span><i>"→"</i><strong>"MOTION"</strong><i>"→"</i><span>"RENDER"</span></div>
+                        <p class="visual-caption">"DETERMINISTIC ANIMATION / CROSS-PLATFORM RENDERING"</p>
+                    }.into_any(),
+                    "credential" => view! {
+                        <div class="project-flow"><span>"KEY INPUT"</span><i>"→"</i><strong>"SOUND"</strong><i>"→"</i><span>"OUTPUT"</span></div>
+                        <p class="visual-caption">"MECHANICAL SOUND / PRIVACY-FIRST INPUT"</p>
+                    }.into_any(),
+                    _ => view! {
+                        <div class="project-flow"><span>"BUILD"</span><i>"→"</i><strong>"TEST"</strong><i>"→"</i><span>"IMPROVE"</span></div>
+                        <p class="visual-caption">"SOFTWARE ENGINEERING / ITERATIVE DEVELOPMENT"</p>
+                    }.into_any(),
                 }}
             </div>
             <div class="project-body">
