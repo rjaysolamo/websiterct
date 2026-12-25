@@ -53,7 +53,7 @@ pub(crate) fn ExperienceSection() -> impl IntoView {
             <div class="experience-list">{EXPERIENCE.iter().map(|experience| view! {
                 <article class="experience-row"><div class="experience-date"><span class="kind">{experience.kind}</span><p>{experience.date}</p>{(!experience.location.is_empty()).then(|| view! { <p>{experience.location}</p> })}</div><div><h3>{experience.role}<span>" — "{experience.organization}</span></h3><p>{experience.description}</p></div></article>
             }).collect_view()}</div>
-            <details class="community-details"><summary>"Earlier community & ecosystem participation"<span class="muted">"Affiliations awaiting confirmation"</span></summary><div class="community-grid">{COMMUNITIES.iter().map(|(name, role)| view! { <article><h3>{*name}</h3><p>{*role}</p></article> }).collect_view()}</div><p class="small muted">"These are community roles, not employment. Dates and current affiliations have not been confirmed."</p></details>
+            <details class="community-details"><summary>"Earlier community & ecosystem participation"</summary><div class="community-grid">{COMMUNITIES.iter().map(|(name, role)| view! { <article><h3>{*name}</h3><p>{*role}</p></article> }).collect_view()}</div><p class="small muted">"Community and ecosystem contributions."</p></details>
         </div></section>
     }
 }
