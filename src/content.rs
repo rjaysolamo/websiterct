@@ -79,6 +79,15 @@ pub const PROJECTS: &[Project] = &[
     },
 ];
 
+pub struct Experience {
+    pub role: &'static str,
+    pub organization: &'static str,
+    pub kind: &'static str,
+    pub date: &'static str,
+    pub location: &'static str,
+    pub description: &'static str,
+}
+
 pub const EXPERIENCE: &[Experience] = &[
     Experience {
         role: "Rust Developer",
