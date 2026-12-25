@@ -156,7 +156,7 @@ pub(crate) fn ProjectCard(project: Project, index: usize) -> impl IntoView {
                 <div class="tags">{project.stack.iter().map(|technology| view! { <span class:rust-accent=*technology == "Rust">{*technology}</span> }).collect_view()}</div>
                 <div class="project-links">
                     {project.repository.map(|href| view! { <a href=href aria-label=format!("View {} repository on GitHub", project.name)>"Repository ↗"</a> })}
-                    {project.demo.map(|href| view! { <a href=href aria-label=format!("Open {} demo", project.name)>"Demo ↗"</a> }.into_any()).unwrap_or_else(|| view! { <span class="muted">"Demo coming soon"</span> }.into_any())}
+                    {project.demo.map(|href| view! { <a href=href aria-label=format!("Open {} demo", project.name)>"Demo ↗"</a> })}
                 </div>
                 {project.related_source.map(|(label, href)| view! { <a class="related-source" href=href>{label}" ↗"</a> })}
             </div>
