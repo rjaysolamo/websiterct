@@ -98,7 +98,7 @@ pub const EXPERIENCE: &[Experience] = &[
         role: "Devcore",
         organization: "Davao DeFi Community",
         kind: "Seasonal · Community contribution",
-        date: "August 2025 – November 2026 · 1 year 4 months",
+        date: "August 2025 – Present",
         location: "Davao City, Philippines · Hybrid",
         description: "Contributed to the Davao Web3 ecosystem through community discussions, workshops, technical sessions, and educational initiatives. Focused on helping developers and students understand blockchain technology, supporting developer adoption, and strengthening the local Web3 community.",
     },
