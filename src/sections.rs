@@ -11,7 +11,7 @@ pub(crate) fn About() -> impl IntoView {
                 <p class="mono small muted">"SELF-TAUGHT. ALWAYS LEARNING."</p>
             </div>
             <div class="about-copy">
-                <p class="large-copy">"I’m Rjay Solamo, a Web3 Engineer and Blockchain Developer focused on building secure, reliable, and practical decentralized systems."</p>
+                <p class="large-copy">"I’m Racker Joy Jugalbot, a Web3 Engineer and Blockchain Developer focused on building secure, reliable, and practical decentralized systems."</p>
                 <p>"My work spans Rust, Solidity, and blockchain application development, with experience across smart contracts, backend infrastructure, blockchain applications, and developer tooling. I enjoy working close to the protocol layer — understanding how systems work underneath the abstractions and turning complex technical problems into clean, maintainable solutions."</p>
                 <p>"I’m also deeply interested in cryptography and secure systems, particularly zero-knowledge proofs, MPC, digital signatures, hashing, key management, and cryptographic protocols."</p>
                 <p>"I believe great blockchain software isn’t just about putting something onchain — it’s about building systems that are secure, verifiable, efficient, and built to last."</p>
