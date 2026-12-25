@@ -1510,6 +1510,9 @@ dependencies = [
  "leptos_axum",
  "leptos_meta",
  "leptos_router",
+ "katang-tween",
+ "katang-easing",
+ "katang-core",
  "serde",
  "tokio",
  "wasm-bindgen",
@@ -2482,3 +2485,28 @@ name = "zmij"
 version = "1.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
+
+[[package]]
+name = "katang-core"
+version = "0.1.3"
+source = "git+https://github.com/rjaysolamo/Katang?rev=79b048cdd523ec72224ebc60d4d65812c9cc4ecb#79b048cdd523ec72224ebc60d4d65812c9cc4ecb"
+
+[[package]]
+name = "katang-easing"
+version = "0.1.3"
+source = "git+https://github.com/rjaysolamo/Katang?rev=79b048cdd523ec72224ebc60d4d65812c9cc4ecb#79b048cdd523ec72224ebc60d4d65812c9cc4ecb"
+
+[[package]]
+name = "katang-interpolate"
+version = "0.1.3"
+source = "git+https://github.com/rjaysolamo/Katang?rev=79b048cdd523ec72224ebc60d4d65812c9cc4ecb#79b048cdd523ec72224ebc60d4d65812c9cc4ecb"
+
+[[package]]
+name = "katang-tween"
+version = "0.1.3"
+source = "git+https://github.com/rjaysolamo/Katang?rev=79b048cdd523ec72224ebc60d4d65812c9cc4ecb#79b048cdd523ec72224ebc60d4d65812c9cc4ecb"
+dependencies = [
+ "katang-core",
+ "katang-easing",
+ "katang-interpolate",
+]
