@@ -521,6 +521,11 @@ const RULES: &[Rule] = &[
         &[(MarginInline, "7px"), (Color, "#84917d")],
     ),
     rule(".hero-system", &[(MinWidth, "0")]),
+    rule(".hero-system .about-section", &[(PaddingTop, "22px")]),
+    rule(".hero-system .about-grid", &[(GridTemplateColumns, "1fr"), (Gap, "18px")]),
+    rule(".hero-system .about-grid blockquote", &[(FontSize, "22px"), (MarginBlock, "18px"), (MaxWidth, "none")]),
+    rule(".hero-system .about-copy .large-copy", &[(FontSize, "17px")]),
+    rule(".hero-system .about-copy p", &[(FontSize, "12px"), (MarginBottom, "13px"), (LineHeight, "1.8")]),
     rule(
         ".hero-portrait",
         &[
