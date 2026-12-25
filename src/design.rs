@@ -1343,7 +1343,7 @@ const RULES: &[Rule] = &[
         ".stack-layout",
         &[
             (Display, "grid"),
-            (GridTemplateColumns, "1.7fr 1fr"),
+            (GridTemplateColumns, "1fr"),
             (Gap, "45px"),
             (MarginTop, "35px"),
             (AlignItems, "start"),
@@ -1398,75 +1398,6 @@ const RULES: &[Rule] = &[
         ".primary-skill dt, .primary-skill dd",
         &[(Color, "var(--rust)"), (FontWeight, "600")],
     ),
-    rule(
-        ".developer-dashboard",
-        &[
-            (Padding, "23px"),
-            (Border, "1px solid #47563f"),
-            (BorderRadius, "5px"),
-            (Background, "#111812"),
-        ],
-    ),
-    rule(
-        ".panel-header h3",
-        &[(Font, "11px var(--mono)"), (Color, "#d0dcc6")],
-    ),
-    rule(".panel-header > span", &[(Color, "var(--green)")]),
-    rule(
-        ".developer-dashboard > p.small",
-        &[(FontSize, "10px"), (MarginTop, "12px")],
-    ),
-    rule(".dashboard-list", &[(MarginTop, "24px")]),
-    rule(".dashboard-row", &[(MarginBottom, "19px")]),
-    rule(
-        ".dashboard-row > div:first-child",
-        &[
-            (Display, "flex"),
-            (JustifyContent, "space-between"),
-            (Gap, "10px"),
-            (FontSize, "11px"),
-            (AlignItems, "baseline"),
-        ],
-    ),
-    rule(".dashboard-row strong", &[(FontWeight, "500")]),
-    rule(
-        ".dashboard-row span",
-        &[(Font, "8px var(--mono)"), (Color, "#b3c1a8")],
-    ),
-    rule(
-        ".skill-marks",
-        &[
-            (Display, "flex"),
-            (Gap, "4px"),
-            (Height, "5px"),
-            (MarginTop, "9px"),
-        ],
-    ),
-    rule(
-        ".skill-marks > span",
-        &[(Background, "#2b382b"), (Flex, "1"), (BorderRadius, "1px")],
-    ),
-    rule(".skill-marks .filled", &[(Background, "#a2ba88")]),
-    rule(
-        ".dashboard-disclaimer",
-        &[
-            (FontSize, "10px"),
-            (Color, "#bac8af"),
-            (PaddingTop, "8px"),
-            (BorderTop, "1px solid var(--line)"),
-        ],
-    ),
-    rule(
-        ".rust-stack",
-        &[
-            (BorderTop, "1px solid var(--line)"),
-            (MarginTop, "20px"),
-            (PaddingTop, "15px"),
-            (FontSize, "10px"),
-        ],
-    ),
-    rule(".rust-stack .mono", &[(FontSize, "8px")]),
-    rule(".rust-stack p", &[(MarginTop, "5px")]),
     rule(
         ".projects",
         &[
