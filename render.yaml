@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: rjay-portfolio
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: SITE_ORIGIN
+        sync: false
