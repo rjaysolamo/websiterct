@@ -78,7 +78,6 @@ fn Home() -> impl IntoView {
         <Header/>
         <main id="main">
             <Hero/>
-            <About/>
             <Projects/>
             <OpenSource/>
             <ExperienceSection/>
@@ -109,6 +108,7 @@ fn Hero() -> impl IntoView {
                     <div class="portrait-frame"><img src="/rjay-solamo.jpg" alt="Portrait of Rjay Solamo" width="208" height="236" fetchpriority="high"/></div>
                     <figcaption><span>"RJAY SOLAMO"</span><p>"Software. Systems."<br/>"The layers underneath."</p><span class="mono muted">"Davao City · Philippines"</span></figcaption>
                 </figure>
+                <About/>
             </div>
         </section>
         <div class="tech-strip"><div class="container"><span class="mono">"ENGINEERING TOOLKIT"</span>
