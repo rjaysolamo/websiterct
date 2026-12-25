@@ -70,7 +70,7 @@ fn Header() -> impl IntoView {
 fn Home() -> impl IntoView {
     view! {
         <Title text="Rjay Solamo — Rust Engineer & Open-Source Builder"/>
-        <Meta name="description" content="Rjay Solamo is a Rust engineer and open-source builder in Davao City, Philippines. Explore Rust systems, developer tools, blockchain infrastructure, and the Katang animation engine."/>
+        <Meta name="description" content="Rjay Solamo is a Rust engineer and open-source builder in Davao City, Philippines. Explore Rust systems, developer tools, blockchain infrastructure, and open-source engineering."/>
         <Meta property="og:title" content="Rjay Solamo — Rust Engineering & Open Source"/>
         <Meta property="og:description" content="Rust systems, developer tools, open-source engineering, and cross-platform software. Explore projects and engineering work by Rjay Solamo."/>
         <Meta name="description" content="Rjay Solamo, Rust engineer and open-source builder in Davao City, Philippines. Building developer tools, backend systems, blockchain infrastructure, and reliable software."/>
