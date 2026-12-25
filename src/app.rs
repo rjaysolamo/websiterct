@@ -119,18 +119,6 @@ fn Hero() -> impl IntoView {
                     <div class="portrait-frame"><img src="/rjay-solamo.jpg" alt="Portrait of Rjay Solamo" width="208" height="236" fetchpriority="high"/></div>
                     <figcaption><span>"RJAY SOLAMO"</span><p>"Software. Systems."<br/>"The layers underneath."</p><span class="mono muted">"Davao City · Philippines"</span></figcaption>
                 </figure>
-                <article class="katang-stage" aria-labelledby="katang-stage-title">
-                    <div class="katang-stage-top"><span>"FEATURED ENGINEERING"</span><span>"01 / MOTION"</span></div>
-                    <a class="katang-preview" href="https://github.com/rjaysolamo/Katang" aria-label="Explore the Katang animation engine repository">
-                        <img src="https://raw.githubusercontent.com/rjaysolamo/Katang/main/assets/katang-preview.jpg" alt="Katang Rust-native animation engine preview" loading="eager" width="900" height="520"/>
-                        <span class="katang-preview-mark" aria-hidden="true">"K"</span>
-                    </a>
-                    <div class="katang-stage-bottom">
-                        <div><h2 id="katang-stage-title">"KATANG"</h2><p>"Rust-native animation engine"</p></div>
-                        <a href="https://github.com/rjaysolamo/Katang">"Explore engine ↗"</a>
-                    </div>
-                    <div class="katang-capabilities"><span>"DETERMINISTIC TIME"</span><span>"TYPED MOTION"</span><span>"CROSS-PLATFORM"</span></div>
-                </article>
             </div>
         </section>
         <div class="tech-strip"><div class="container"><span class="mono">"ENGINEERING TOOLKIT"</span>
