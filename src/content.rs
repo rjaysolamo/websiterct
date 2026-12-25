@@ -106,9 +106,9 @@ pub const EXPERIENCE: &[Experience] = &[
         role: "Co-Founder",
         organization: "Web3 Davao",
         kind: "Community leadership",
-        date: "Current status to be verified",
+        date: "Dates not supplied",
         location: "Davao City, Philippines",
-        description: "Web3 developer community, blockchain education, technical events, developer ecosystem, and blockchain projects. Current affiliation awaits confirmation.",
+        description: "Co-founded a local Web3 developer community focused on blockchain education, technical events, ecosystem development, and supporting blockchain projects.",
     },
 ];
 
