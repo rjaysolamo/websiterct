@@ -95,12 +95,12 @@ pub const EXPERIENCE: &[Experience] = &[
         description: "Smart contracts, blockchain applications, Web3 integration, and backend systems.",
     },
     Experience {
-        role: "Core Developer",
-        organization: "Davao DeFi Devcore",
-        kind: "Community contribution",
-        date: "Dates not supplied",
-        location: "Davao City, Philippines",
-        description: "Blockchain development, Web3 architecture, decentralized applications, and the developer ecosystem. Technical education, talks, and workshops.",
+        role: "Devcore",
+        organization: "Davao DeFi Community",
+        kind: "Seasonal · Community contribution",
+        date: "August 2025 – November 2026 · 1 year 4 months",
+        location: "Davao City, Philippines · Hybrid",
+        description: "Contributed to the Davao Web3 ecosystem through community discussions, workshops, technical sessions, and educational initiatives. Focused on helping developers and students understand blockchain technology, supporting developer adoption, and strengthening the local Web3 community.",
     },
     Experience {
         role: "Co-Founder",
