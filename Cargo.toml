@@ -17,13 +17,12 @@ leptos_meta = { version = "0.8.0" }
 tokio = { version = "1", features = ["rt-multi-thread"], optional = true }
 wasm-bindgen = { version = "0.2.106", optional = true }
 web-sys = { version = "0.3", optional = true, features = ["IntersectionObserver", "IntersectionObserverEntry", "MediaQueryList", "CssStyleDeclaration", "Element", "HtmlElement", "NodeList", "Window"] }
+serde = { version = "1", features = ["derive"] }
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]
 katang-core = { git = "https://github.com/rjaysolamo/Katang", rev = "79b048cdd523ec72224ebc60d4d65812c9cc4ecb" }
 katang-easing = { git = "https://github.com/rjaysolamo/Katang", rev = "79b048cdd523ec72224ebc60d4d65812c9cc4ecb" }
 katang-tween = { git = "https://github.com/rjaysolamo/Katang", rev = "79b048cdd523ec72224ebc60d4d65812c9cc4ecb" }
-
-serde = { version = "1", features = ["derive"] }
 
 [features]
 hydrate = [
