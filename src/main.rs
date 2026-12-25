@@ -34,7 +34,8 @@ async fn main() -> Result<()> {
 
     // A configured origin avoids publishing invented deployment URLs.
     let origin = site_origin(std::env::var_os("SITE_ORIGIN"))
-    .unwrap_or_else(|_| "http://localhost:3000".into());    let escaped_origin = origin
+        .unwrap_or_else(|_| "http://localhost:3000".into());
+    let escaped_origin = origin
         .replace('&', "&amp;")
         .replace('<', "&lt;")
         .replace('>', "&gt;")
