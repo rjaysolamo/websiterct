@@ -12,7 +12,7 @@ Checked 23 October 2026 against the public GitHub API and repository source. The
 | University Onchain Voting | [Repository](https://github.com/rjaysolamo/blockchin-voting) | GitHub fork metadata and `contracts/BlockchainVoting.sol`: createElection, registerCandidate, castVote, getResultsByPosition | Repository is a fork of RICKYLER/blockchin-voting. Personal contribution scope and deployment are not independently verified. No sole-authorship claim. |
 | Proof of Contribution | Owner-supplied concept | No matching public repository found in the profile listing | Concept only; features are design scope, not completed functionality. No repository, demo, or contract URL fabricated. |
 
-AirChainPay and CredForge homepage URLs from GitHub metadata returned HTTP 200. This only verifies availability of a page, not functional demos, wallet interactions, or deployed contracts. They are therefore not published as working demo links. Demo labels remain “coming soon.”
+AirChainPay and CredForge homepage URLs from GitHub metadata returned HTTP 200. This only verifies availability of a page, not functional demos, wallet interactions, or deployed contracts. They are therefore not published as working demo links.
 
 ## Open-source repository entries
 
