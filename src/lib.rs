@@ -14,3 +14,6 @@ pub fn hydrate() {
 pub mod content;
 
 mod sections;
+
+#[cfg(feature = "hydrate")]
+mod motion;
