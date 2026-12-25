@@ -52,7 +52,7 @@ pub const PROJECTS: &[Project] = &[
         stack: &["Rust", "Graphics", "Animation", "Cross-platform"],
         status: "Active Development",
         note: "A work-in-progress engine. Platform rendering and accessibility capabilities are tracked as engineering milestones.",
-        repository: Some("https://github.com/rjaysolamo/katang"),
+        repository: Some("https://github.com/rjaysolamo/Katang"),
         related_source: None, demo: None, visual: "payment",
     },
     Project {
@@ -74,7 +74,7 @@ pub const PROJECTS: &[Project] = &[
         stack: &["Rust", "Systems Engineering"],
         status: "In Development",
         note: "Project scope and implementation are evolving; consult the repository for current capabilities.",
-        repository: Some("https://github.com/rjaysolamo/alimango"),
+        repository: Some("https://github.com/rjaysolamo/Alimango"),
         related_source: None, demo: None, visual: "reputation",
     },
 ];
@@ -321,9 +321,9 @@ pub struct Repository {
 pub const REPOSITORIES: &[Repository] = &[
     Repository { name: "DANAI", description: "Rust-first coding agent and engineering orchestration project.", language: "Rust", url: "https://github.com/rjaysolamo/DANAI" },
     Repository { name: "InDexAI", description: "Solana-first blockchain transaction indexing, tracing, and investigation.", language: "Rust", url: "https://github.com/rjaysolamo/InDexAI" },
-    Repository { name: "Katang", description: "Modular Rust-native animation and rendering engine.", language: "Rust", url: "https://github.com/rjaysolamo/katang" },
+    Repository { name: "Katang", description: "Modular Rust-native animation and rendering engine.", language: "Rust", url: "https://github.com/rjaysolamo/Katang" },
     Repository { name: "Patingog", description: "Rust desktop audio application with synthesized and overlapping sound playback.", language: "Rust", url: "https://github.com/rjaysolamo/patingog" },
-    Repository { name: "Alimango", description: "Rust-native over-the-air update engine.", language: "Rust", url: "https://github.com/rjaysolamo/alimango" },
+    Repository { name: "Alimango", description: "Rust-native over-the-air update engine.", language: "Rust", url: "https://github.com/rjaysolamo/Alimango" },
     Repository { name: "rust-anything", description: "Open-source Rust engineering contributions, issue investigation, and pull requests.", language: "Rust", url: "https://github.com/erkamyaman/rust-anything" },
     Repository { name: "op-succinct", description: "Open-source contributions to succinct proof infrastructure.", language: "Rust", url: "https://github.com/succinctlabs/op-succinct" },
 ];
