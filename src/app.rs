@@ -56,7 +56,7 @@ fn Header() -> impl IntoView {
                     {move || if open.get() { "Close −" } else { "Menu +" }}
                 </button>
                 <nav id="navigation" class:open=move || open.get() aria-label="Main navigation">
-                    {[("About", "/#about"), ("Skills", "/#skills"), ("Projects", "/#projects"), ("Experience", "/#experience")]
+                    {[("About", "/#about"), ("Projects", "/#projects"), ("Open Source", "/#open-source"), ("Experience", "/#experience")]
                         .into_iter().map(|(name, href)| view! {
                             <a href=href on:click=move |_| open.set(false)>{name}</a>
                         }).collect_view()}
@@ -70,10 +70,10 @@ fn Header() -> impl IntoView {
 #[component]
 fn Home() -> impl IntoView {
     view! {
-        <Title text="Rjay Solamo — Web3 Engineer & Rust Developer"/>
-        <Meta name="description" content="Rjay Solamo, Web3 Engineer and Blockchain Builder in Davao City. Rust, Solidity, backend systems, smart contracts, and cryptographic technologies. Open to opportunities."/>
-        <Meta property="og:title" content="Rjay Solamo — Building Secure Systems for the Onchain World"/>
-        <Meta property="og:description" content="Rust engineering, smart contracts, and the cryptographic foundations of reliable onchain systems. Explore projects, engineering philosophy, and open-source work."/>
+        <Title text="Rjay Solamo — Rust Engineer & Open-Source Builder"/>
+        <Meta name="description" content="Rjay Solamo, Rust engineer and open-source builder in Davao City, Philippines. Building developer tools, backend systems, blockchain infrastructure, and reliable software."/>
+        <Meta property="og:title" content="Rjay Solamo — Rust Engineering & Open Source"/>
+        <Meta property="og:description" content="Rust systems engineering, developer tools, blockchain infrastructure, and open-source contributions. Explore projects and engineering work by Rjay Solamo."/>
         <Meta property="og:type" content="website"/>
         <Meta name="twitter:card" content="summary"/>
         <Header/>
@@ -102,15 +102,15 @@ fn Hero() -> impl IntoView {
         <section class="hero container" aria-labelledby="hero-title">
             <div class="hero-copy">
                 <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>"OPEN TO OPPORTUNITIES"</p>
-                <p class="hero-role">"Web3 Engineer / Blockchain Builder"</p>
-                <h1 id="hero-title">"Building Secure"<br/>"Systems for the"<br/><em>"Onchain World."</em></h1>
-                <p class="hero-intro">"I’m Rjay Solamo, a Web3 Engineer focused on "<strong>"Rust"</strong>", Solidity, smart contracts, backend systems, and cryptographic technologies."</p>
+                <p class="hero-role">"Rust Engineer / Open-Source Builder"</p>
+                <h1 id="hero-title">"Building Reliable"<br/>"Systems &"<br/><em>"Developer Tools."</em></h1>
+                <p class="hero-intro">"I’m Rjay Solamo, a Rust-focused software engineer building developer tools, backend systems, and blockchain infrastructure. I contribute to open source and work across the systems behind reliable software."</p>
                 <div class="hero-actions">
                     <a class="button primary" href="#projects">"View Projects "<span aria-hidden="true">"↗"</span></a>
                     <a class="button secondary" href=GITHUB>"GitHub "<span aria-hidden="true">"↗"</span></a>
                     <a class="text-link" href="#contact">"Contact Me "<span aria-hidden="true">"→"</span></a>
                 </div>
-                <p class="location"><span aria-hidden="true">"◎"</span>" Davao City, Philippines"<span class="location-divider" aria-hidden="true">"/"</span>"Rust at the core."</p>
+                <p class="location"><span aria-hidden="true">"◎"</span>" Davao City, Philippines"<span class="location-divider" aria-hidden="true">"/"</span>"Open source. Systems engineering."</p>
             </div>
             <div class="hero-system">
                 <figure class="hero-portrait">
@@ -125,7 +125,7 @@ fn Hero() -> impl IntoView {
                 <span class="tech" class:rust-accent=technology == "Rust"><span aria-hidden="true">"◇ "</span>{technology}</span>
             }).collect_view()}
         </div></div>
-        <div class="container supporting-statement"><p>"I build software where "<span>"correctness, security,"</span>" and "<span>"decentralization"</span>" matter."</p><p>"My work spans the full path of an onchain system — from backend services and APIs, through smart contracts, down to the cryptographic primitives that make it trustworthy. I care about the layers most people abstract away."</p></div>
+        <div class="container supporting-statement"><p>"I build software where "<span>"correctness, reliability,"</span>" and "<span>"maintainability"</span>" matter."</p><p>"My work spans Rust backend systems, developer tooling, blockchain infrastructure, and open-source engineering. I care about the layers beneath the abstractions: clear architecture, predictable behavior, tests, and production reliability."</p></div>
     }
 }
 
