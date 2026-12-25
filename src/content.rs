@@ -66,6 +66,7 @@ pub const PROJECTS: &[Project] = &[
         repository: Some("https://github.com/rjaysolamo/patingog"),
         related_source: None, demo: None, visual: "credential",
     },
+];
 
 pub struct Experience {
     pub role: &'static str,
