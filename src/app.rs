@@ -70,10 +70,10 @@ fn Header() -> impl IntoView {
 #[component]
 fn Home() -> impl IntoView {
     view! {
-        <Title text="Rjay Solamo — Web3 Engineer & Rust Developer"/>
-        <Meta name="description" content="Rjay Solamo, Web3 Engineer and Blockchain Builder in Davao City. Rust, Solidity, backend systems, smart contracts, and cryptographic technologies. Open to opportunities."/>
-        <Meta property="og:title" content="Rjay Solamo — Building Secure Systems for the Onchain World"/>
-        <Meta property="og:description" content="Rust engineering, smart contracts, and the cryptographic foundations of reliable onchain systems. Explore projects, engineering philosophy, and open-source work."/>
+        <Title text="Rjay Solamo — Rust Engineer & Open-Source Builder"/>
+        <Meta name="description" content="Rjay Solamo is a Rust engineer and open-source builder in Davao City, Philippines. Explore Rust systems, developer tools, blockchain infrastructure, and the Katang animation engine."/>
+        <Meta property="og:title" content="Rjay Solamo — Rust Engineering & Open Source"/>
+        <Meta property="og:description" content="Rust systems, developer tools, open-source engineering, and cross-platform software. Explore projects and engineering work by Rjay Solamo."/>
         <Meta property="og:type" content="website"/>
         <Meta name="twitter:card" content="summary"/>
         <Header/>
@@ -102,9 +102,9 @@ fn Hero() -> impl IntoView {
         <section class="hero container" aria-labelledby="hero-title">
             <div class="hero-copy">
                 <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>"OPEN TO OPPORTUNITIES"</p>
-                <p class="hero-role">"Web3 Engineer / Blockchain Builder"</p>
-                <h1 id="hero-title">"Building Secure"<br/>"Systems for the"<br/><em>"Onchain World."</em></h1>
-                <p class="hero-intro">"I’m Rjay Solamo, a Web3 Engineer focused on "<strong>"Rust"</strong>", Solidity, smart contracts, backend systems, and cryptographic technologies."</p>
+                <p class="hero-role">"Rust Engineer / Open-Source Builder"</p>
+                <h1 id="hero-title">"Engineering"<br/>"the layers"<br/><em>"underneath."</em></h1>
+                <p class="hero-intro">"I’m Rjay Solamo. I build "<strong>"Rust systems"</strong>", developer tools, and blockchain infrastructure — with a focus on correctness, performance, and thoughtful engineering."</p>
                 <div class="hero-actions">
                     <a class="button primary" href="#projects">"View Projects "<span aria-hidden="true">"↗"</span></a>
                     <a class="button secondary" href=GITHUB>"GitHub "<span aria-hidden="true">"↗"</span></a>
@@ -117,6 +117,18 @@ fn Hero() -> impl IntoView {
                     <div class="portrait-frame"><img src="/rjay-solamo.jpg" alt="Portrait of Rjay Solamo" width="208" height="236" fetchpriority="high"/></div>
                     <figcaption><span>"RJAY SOLAMO"</span><p>"Software. Systems."<br/>"The layers underneath."</p><span class="mono muted">"Davao City · Philippines"</span></figcaption>
                 </figure>
+                <article class="katang-stage" aria-labelledby="katang-stage-title">
+                    <div class="katang-stage-top"><span>"FEATURED ENGINEERING"</span><span>"01 / MOTION"</span></div>
+                    <a class="katang-preview" href="https://github.com/rjaysolamo/Katang" aria-label="Explore the Katang animation engine repository">
+                        <img src="https://raw.githubusercontent.com/rjaysolamo/Katang/main/assets/katang-preview.jpg" alt="Katang Rust-native animation engine preview" loading="eager" width="900" height="520"/>
+                        <span class="katang-preview-mark" aria-hidden="true">"K"</span>
+                    </a>
+                    <div class="katang-stage-bottom">
+                        <div><h2 id="katang-stage-title">"KATANG"</h2><p>"Rust-native animation engine"</p></div>
+                        <a href="https://github.com/rjaysolamo/Katang">"Explore engine ↗"</a>
+                    </div>
+                    <div class="katang-capabilities"><span>"DETERMINISTIC TIME"</span><span>"TYPED MOTION"</span><span>"CROSS-PLATFORM"</span></div>
+                </article>
                 <NetworkObserver/>
             </div>
         </section>
