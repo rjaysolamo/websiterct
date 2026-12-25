@@ -56,9 +56,9 @@ fn Header() -> impl IntoView {
                 </button>
                 <nav id="navigation" class:open=move || open.get() aria-label="Main navigation">
                     {[("About", "/#about"), ("Projects", "/#projects"), ("Open Source", "/#open-source"), ("Experience", "/#experience")]
-                        .into_iter().map(|(name, href)| view! {
-                            <a href=href on:click=move |_| open.set(false)>{name}</a>
-                        }).collect_view()}
+                    .into_iter().map(|(name, href)| view! {
+                        <a href=href on:click=move |_| open.set(false)>{name}</a>
+                    }).collect_view()}
                     <a class="nav-contact" href="/#contact" on:click=move |_| open.set(false)>"Contact Me "<span aria-hidden="true">"↗"</span></a>
                 </nav>
             </div>
@@ -70,28 +70,18 @@ fn Header() -> impl IntoView {
 fn Home() -> impl IntoView {
     view! {
         <Title text="Rjay Solamo — Rust Engineer & Open-Source Builder"/>
-        <Meta name="description" content="Rjay Solamo is a Rust engineer and open-source builder in Davao City, Philippines. Explore Rust systems, developer tools, blockchain infrastructure, and open-source engineering."/>
-        <Meta property="og:title" content="Rjay Solamo — Rust Engineering & Open Source"/>
-        <Meta property="og:description" content="Rust systems, developer tools, open-source engineering, and cross-platform software. Explore projects and engineering work by Rjay Solamo."/>
-        <Meta name="description" content="Rjay Solamo, Rust engineer and open-source builder in Davao City, Philippines. Building developer tools, backend systems, blockchain infrastructure, and reliable software."/>
-        <Meta property="og:title" content="Rjay Solamo — Rust Engineering & Open Source"/>
-        <Meta property="og:description" content="Rust systems engineering, developer tools, blockchain infrastructure, and open-source contributions. Explore projects and engineering work by Rjay Solamo."/>
+        <Meta name="description" content="Rjay Solamo is a Rust engineer in Davao City, Philippines. Explore his personal software projects and open-source contributions."/>
+        <Meta property="og:title" content="Rjay Solamo — Software Engineer"/>
+        <Meta property="og:description" content="Personal projects and open-source contributions by Rjay Solamo."/>
         <Meta property="og:type" content="website"/>
         <Meta name="twitter:card" content="summary"/>
         <Header/>
         <main id="main">
             <Hero/>
             <About/>
-            <Philosophy/>
-            <TechnicalStack/>
             <Projects/>
-            <Architecture/>
-            <Cryptography/>
-            <ExperienceSection/>
-            <Achievements/>
-            <CurrentFocus/>
             <OpenSource/>
-            <Writing/>
+            <ExperienceSection/>
             <Contact/>
         </main>
         <Footer/>
@@ -180,7 +170,7 @@ fn Footer() -> impl IntoView {
         <footer class="footer"><div class="container">
             <div class="footer-top"><div><a href="/" class="footer-name">"RJAY SOLAMO"</a><p>"Web3 Engineer · Smart Contract Developer · Rust Developer"</p><p class="muted">"Building at the intersection of software, blockchain, and cryptography."</p></div><a class="text-link" href="#main">"Back to top ↑"</a></div>
             <nav aria-label="Footer navigation">
-                {[("About", "/#about"), ("Projects", "/#projects"), ("Experience", "/#experience"), ("Skills", "/#skills"), ("Achievements", "/#achievements"), ("GitHub", GITHUB), ("Contact", "/#contact")].into_iter().map(|(label, href)| view! { <a href=href>{label}</a> }).collect_view()}
+                {[("About", "/#about"), ("Projects", "/#projects"), ("Open Source", "/#open-source"), ("Experience", "/#experience"), ("Contact", "/#contact"), ("GitHub", GITHUB)].into_iter().map(|(label, href)| view! { <a href=href>{label}</a> }).collect_view()}
             </nav>
             <div class="footer-bottom"><span>"© 2026 Rjay Solamo. All rights reserved."</span><span>"Leptos SSR · Axum · Rust / WebAssembly · HTML & CSS"</span><a href=format!("mailto:{EMAIL}")>"Say hello ↗"</a></div>
         </div></footer>
