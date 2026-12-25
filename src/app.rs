@@ -112,7 +112,7 @@ fn Hero() -> impl IntoView {
             </div>
         </section>
         <div class="tech-strip"><div class="container"><span class="mono">"ENGINEERING TOOLKIT"</span>
-            {["Rust", "Solidity", "Axum", "Leptos", "Tokio", "EVM", "Cryptography"].into_iter().map(|technology| view! {
+            {["Rust", "Solidity", "Axum", "Tokio", "EVM", "Cryptography"].into_iter().map(|technology| view! {
                 <span class="tech" class:rust-accent=technology == "Rust"><span aria-hidden="true">"◇ "</span>{technology}</span>
             }).collect_view()}
         </div></div>
