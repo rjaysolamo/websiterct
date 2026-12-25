@@ -68,6 +68,8 @@ fn Header() -> impl IntoView {
 
 #[component]
 fn Home() -> impl IntoView {
+        #[cfg(feature = "hydrate")]
+        on_mount(crate::motion::start);
     view! {
         <Title text="Racker Joy Jugalbot — Rust Engineer & Open-Source Builder"/>
         <Meta name="description" content="Racker Joy Jugalbot is a Rust engineer in Davao City, Philippines. Explore his personal software projects and open-source contributions."/>
@@ -92,7 +94,7 @@ fn Home() -> impl IntoView {
 fn Hero() -> impl IntoView {
     view! {
         <section class="hero container" aria-labelledby="hero-title">
-            <div class="hero-copy">
+            <div class="hero-copy katang-reveal">
                 <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>"OPEN TO OPPORTUNITIES"</p>
                 <p class="hero-role">"Rust Engineer / Open-Source Builder"</p>
                 <h1 id="hero-title">"Building Reliable"<br/>"Systems &"<br/><em>"Developer Tools."</em></h1>
@@ -104,7 +106,7 @@ fn Hero() -> impl IntoView {
                 </div>
                 <p class="location"><span aria-hidden="true">"◎"</span>" Davao City, Philippines"<span class="location-divider" aria-hidden="true">"/"</span>"Open source. Systems engineering."</p>
             </div>
-            <div class="hero-system">
+            <div class="hero-system katang-reveal">
                 <figure class="hero-portrait">
                     <div class="portrait-frame"><img src="/rjay-solamo.jpg" alt="Portrait of Racker Joy Jugalbot" width="208" height="236" fetchpriority="high"/></div>
                     <figcaption><span>"RACKER JOY JUGALBOT"</span><p>"Software. Systems."<br/>"The layers underneath."</p><span class="mono muted">"Davao City · Philippines"</span></figcaption>
@@ -116,7 +118,7 @@ fn Hero() -> impl IntoView {
                 <span class="tech" class:rust-accent=technology == "Rust"><span aria-hidden="true">"◇ "</span>{technology}</span>
             }).collect_view()}
         </div></div>
-        <div class="container supporting-statement"><p>"I build software where "<span>"correctness, reliability,"</span>" and "<span>"maintainability"</span>" matter."</p><p>"My work spans Rust backend systems, developer tooling, blockchain infrastructure, and open-source engineering. I care about the layers beneath the abstractions: clear architecture, predictable behavior, tests, and production reliability."</p></div>
+        <div class="container supporting-statement katang-reveal"><p>"I build software where "<span>"correctness, reliability,"</span>" and "<span>"maintainability"</span>" matter."</p><p>"My work spans Rust backend systems, developer tooling, blockchain infrastructure, and open-source engineering. I care about the layers beneath the abstractions: clear architecture, predictable behavior, tests, and production reliability."</p></div>
     }
 }
 
@@ -136,7 +138,7 @@ pub(crate) fn SectionHeading(
 #[component]
 pub(crate) fn ProjectCard(project: Project, index: usize) -> impl IntoView {
     view! {
-        <article class="project-card">
+        <article class="project-card katang-reveal">
             <div class=format!("project-visual {}", project.visual) aria-hidden="true">
                 <div class="visual-top"><span>{format!("PROJECT {:02}", index + 1)}</span><span>{project.category}</span></div>
                 {match project.visual {
