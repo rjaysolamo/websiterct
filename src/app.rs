@@ -172,7 +172,7 @@ fn Footer() -> impl IntoView {
             <nav aria-label="Footer navigation">
                 {[("About", "/#about"), ("Projects", "/#projects"), ("Open Source", "/#open-source"), ("Experience", "/#experience"), ("Contact", "/#contact"), ("GitHub", GITHUB)].into_iter().map(|(label, href)| view! { <a href=href>{label}</a> }).collect_view()}
             </nav>
-            <div class="footer-bottom"><span>"© 2026 Rjay Solamo. All rights reserved."</span><span>"Leptos SSR · Axum · Rust / WebAssembly · HTML & CSS"</span><a href=format!("mailto:{EMAIL}")>"Say hello ↗"</a></div>
+            <div class="footer-bottom"><span>"© 2026 Rjay Solamo. All rights reserved."</span><a href=format!("mailto:{EMAIL}")>"Say hello ↗"</a></div>
         </div></footer>
     }
 }
