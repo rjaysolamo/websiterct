@@ -127,26 +127,6 @@ pub const COMMUNITIES: &[(&str, &str)] = &[
     ("peaq Philippines", "Ambassador & ecosystem participation"),
 ];
 
-// Matches the owner's existing rjay/data/achievements.ts records.
-// These are owner-listed placements, not independently verified event results.
-pub const ACHIEVEMENTS: &[(&str, &str, &[&str])] = &[
-    (
-        "Champion",
-        "Mindanao Blockchain AI Hackathon",
-        &["Blockchain", "AI", "Hackathon"],
-    ),
-    (
-        "Second Place",
-        "Base Batches Mindanao",
-        &["Blockchain", "AI", "Hackathon"],
-    ),
-    (
-        "Third Place",
-        "Sui Builder Program Davao",
-        &["Sui", "Move", "Blockchain Development"],
-    ),
-];
-
 // Selected contributions to repositories maintained outside this portfolio.
 // Open pull requests are identified as in progress, not as merged work.
 pub const CONTRIBUTIONS: &[(&str, &str, &str, &str)] = &[
