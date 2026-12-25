@@ -21,7 +21,7 @@ RUN apt-get update \
     && apt-get install --no-install-recommends -y ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
-COPY --from=builder /app/target/server/release/rjay-portfolio /usr/local/bin/rjay-portfolio
+COPY --from=builder /app/target/release/rjay-portfolio /usr/local/bin/rjay-portfolio
 COPY --from=builder /app/target/site /app/target/site
 COPY --from=builder /app/Cargo.toml /app/Cargo.toml
 
