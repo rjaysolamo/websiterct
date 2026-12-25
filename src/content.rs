@@ -79,145 +79,6 @@ pub const PROJECTS: &[Project] = &[
     },
 ];
 
-pub struct SkillGroup {
-    pub name: &'static str,
-    pub skills: &'static [(&'static str, &'static str)],
-}
-
-pub const SKILLS: &[SkillGroup] = &[
-    SkillGroup {
-        name: "Languages",
-        skills: &[
-            ("Rust", "Primary"),
-            ("Solidity", "Strong"),
-            ("TypeScript", "Primary · project work"),
-            ("JavaScript", "Strong · project work"),
-            ("Move", "Working Knowledge"),
-        ],
-    },
-    SkillGroup {
-        name: "Blockchain",
-        skills: &[
-            ("Ethereum / EVM", "Strong"),
-            ("Sui", "Working Knowledge"),
-            ("Move", "Working Knowledge"),
-            ("Smart Contracts", "Strong"),
-            ("Web3", "Strong"),
-            ("Onchain Applications", "Strong"),
-        ],
-    },
-    SkillGroup {
-        name: "Backend Engineering",
-        skills: &[
-            ("REST APIs", "Strong"),
-            ("WebSockets", "Working Knowledge"),
-            ("CLI Applications", "Strong"),
-            ("Linux", "Strong"),
-            ("Git", "Primary"),
-            ("Backend Architecture", "Strong"),
-        ],
-    },
-    SkillGroup {
-        name: "Cryptography",
-        skills: &[
-            ("Hash Functions", "Strong"),
-            ("SHA Family", "Strong"),
-            ("Digital Signatures", "Strong"),
-            ("secp256k1", "Working Knowledge"),
-            ("EIP-712", "Working Knowledge"),
-            ("Merkle Trees", "Strong"),
-            ("Zero-Knowledge Proofs", "Exploring"),
-            ("MPC", "Exploring"),
-        ],
-    },
-];
-
-// The discrete marks communicate self-described categories, never measured scores.
-pub const DASHBOARD: &[(&str, &str, u8)] = &[
-    ("Rust", "Primary", 4),
-    ("Solidity", "Strong", 3),
-    ("TypeScript", "Primary · project work", 4),
-    ("Web3", "Primary", 4),
-    ("Smart Contracts", "Strong", 3),
-    ("Cryptography", "Working Knowledge", 2),
-];
-
-pub const PRINCIPLES: &[(&str, &str)] = &[
-    (
-        "Security First",
-        "Design systems with security and failure scenarios in mind.",
-    ),
-    (
-        "Understand the Protocol",
-        "Don’t just use the abstraction. Understand what happens underneath it.",
-    ),
-    (
-        "Simple Systems",
-        "Prefer clear architecture over unnecessary complexity.",
-    ),
-    (
-        "Verify Everything",
-        "Test assumptions, validate data, and verify critical operations.",
-    ),
-];
-
-pub const LAYERS: &[(&str, &str, &str)] = &[
-    (
-        "User",
-        "intent",
-        "Initiates an action and decides what to authorize.",
-    ),
-    (
-        "Frontend",
-        "interface",
-        "Presents the interface and wallet interaction. Makes the intended action understandable before signing.",
-    ),
-    (
-        "API / Backend",
-        "coordinate",
-        "Processes requests, validates inputs, and coordinates services without assuming the client is trusted.",
-    ),
-    (
-        "Smart Contract",
-        "rules",
-        "Enforces onchain business rules and checks authorized state transitions.",
-    ),
-    (
-        "Cryptographic Verification",
-        "verify",
-        "Validates signatures and proofs as required by the protocol.",
-    ),
-    (
-        "Blockchain",
-        "execute",
-        "Executes and records transactions under the network’s consensus rules.",
-    ),
-    (
-        "Onchain State",
-        "commit",
-        "Stores the resulting verifiable state.",
-    ),
-];
-
-pub const CRYPTO_CONCEPTS: &[(&str, &str)] = &[
-    ("Hash functions", "Integrity and commitments"),
-    ("Digital signatures", "Authenticity"),
-    ("Zero-knowledge proofs", "Privacy"),
-    ("MPC", "Distributed trust"),
-    ("Merkle trees", "Efficient proofs"),
-    ("Finite fields", "Algebraic structure"),
-    ("Secure key management", "Custody"),
-];
-
-pub struct Experience {
-    pub role: &'static str,
-    pub organization: &'static str,
-    pub kind: &'static str,
-    pub date: &'static str,
-    pub location: &'static str,
-    pub description: &'static str,
-}
-
 pub const EXPERIENCE: &[Experience] = &[
     Experience {
         role: "Rust Developer",
@@ -309,36 +170,26 @@ pub const ACHIEVEMENTS: &[(&str, &str, &[&str])] = &[
     ),
 ];
 
-pub struct Repository {
-    pub name: &'static str,
-    pub description: &'static str,
-    pub language: &'static str,
-    pub url: &'static str,
-}
-
-// Primary languages are GitHub's reported classifications, checked 2026-10-23.
-// No counts, popularity metrics, activity graphs, or live API calls.
-pub const REPOSITORIES: &[Repository] = &[
-    Repository { name: "DANAI", description: "Rust-first coding agent and engineering orchestration project.", language: "Rust", url: "https://github.com/rjaysolamo/DANAI" },
-    Repository { name: "InDexAI", description: "Solana-first blockchain transaction indexing, tracing, and investigation.", language: "Rust", url: "https://github.com/rjaysolamo/InDexAI" },
-    Repository { name: "Katang", description: "Modular Rust-native animation and rendering engine.", language: "Rust", url: "https://github.com/rjaysolamo/Katang" },
-    Repository { name: "Patingog", description: "Rust desktop audio application with synthesized and overlapping sound playback.", language: "Rust", url: "https://github.com/rjaysolamo/patingog" },
-    Repository { name: "Alimango", description: "Rust-native over-the-air update engine.", language: "Rust", url: "https://github.com/rjaysolamo/Alimango" },
-    Repository { name: "rust-anything", description: "Open-source Rust engineering contributions, issue investigation, and pull requests.", language: "Rust", url: "https://github.com/erkamyaman/rust-anything" },
-    Repository { name: "op-succinct", description: "Open-source contributions to succinct proof infrastructure.", language: "Rust", url: "https://github.com/succinctlabs/op-succinct" },
-];
-
-pub const WRITING: &[(&str, &str)] = &[
+// Selected contributions to repositories maintained outside this portfolio.
+// Open pull requests are identified as in progress, not as merged work.
+pub const CONTRIBUTIONS: &[(&str, &str, &str, &str)] = &[
     (
-        "Rust systems programming",
-        "Learning through practical projects and understanding systems beneath the abstractions.",
+        "op-succinct",
+        "Merged contribution improving resolved commitment caching in the alt-DA path.",
+        "Merged · PR #1074",
+        "https://github.com/succinctlabs/op-succinct/pull/1074",
     ),
     (
-        "Following the flow onchain",
-        "Blockchain investigation methodologies and EVM transaction tracing.",
+        "rust-anything",
+        "Rust tooling, runtime, HTTP, and developer-experience fixes submitted upstream.",
+        "Active pull requests",
+        "https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Arjaysolamo",
     ),
     (
-        "Building reliable backends",
-        "Application architecture and smart contract security fundamentals.",
+        "Optimism",
+        "Contributions to the Kona networking and node tooling ecosystem.",
+        "Active pull requests",
+        "https://github.com/ethereum-optimism/optimism/pulls?q=is%3Apr+author%3Arjaysolamo",
     ),
 ];
+
