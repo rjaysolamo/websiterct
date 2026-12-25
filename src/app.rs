@@ -45,9 +45,9 @@ fn Header() -> impl IntoView {
             if event.key() == "Escape" { open.set(false); }
         }>
             <div class="container nav-wrap">
-                <a href="/" class="wordmark" aria-label="Rjay Solamo home">
+                <a href="/" class="wordmark" aria-label="Racker Joy Jugalbot home">
                     <span class="brand-icon" aria-hidden="true">"rs"<span>"."</span></span>
-                    <span>"RJAY SOLAMO"<small>"RUST / WEB3 ENGINEERING"</small></span>
+                    <span>"RACKER JOY JUGALBOT"<small>"RUST / WEB3 ENGINEERING"</small></span>
                 </a>
                 <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="navigation"
                     aria-expanded=move || open.get().to_string()
@@ -69,10 +69,10 @@ fn Header() -> impl IntoView {
 #[component]
 fn Home() -> impl IntoView {
     view! {
-        <Title text="Rjay Solamo — Rust Engineer & Open-Source Builder"/>
-        <Meta name="description" content="Rjay Solamo is a Rust engineer in Davao City, Philippines. Explore his personal software projects and open-source contributions."/>
-        <Meta property="og:title" content="Rjay Solamo — Software Engineer"/>
-        <Meta property="og:description" content="Personal projects and open-source contributions by Rjay Solamo."/>
+        <Title text="Racker Joy Jugalbot — Rust Engineer & Open-Source Builder"/>
+        <Meta name="description" content="Racker Joy Jugalbot is a Rust engineer in Davao City, Philippines. Explore his personal software projects and open-source contributions."/>
+        <Meta property="og:title" content="Racker Joy Jugalbot — Software Engineer"/>
+        <Meta property="og:description" content="Personal projects and open-source contributions by Racker Joy Jugalbot."/>
         <Meta property="og:type" content="website"/>
         <Meta name="twitter:card" content="summary"/>
         <Header/>
@@ -96,7 +96,7 @@ fn Hero() -> impl IntoView {
                 <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>"OPEN TO OPPORTUNITIES"</p>
                 <p class="hero-role">"Rust Engineer / Open-Source Builder"</p>
                 <h1 id="hero-title">"Building Reliable"<br/>"Systems &"<br/><em>"Developer Tools."</em></h1>
-                <p class="hero-intro">"I’m Rjay Solamo, a Rust-focused software engineer building developer tools, backend systems, and blockchain infrastructure. I contribute to open source and work across the systems behind reliable software."</p>
+                <p class="hero-intro">"I’m Racker Joy Jugalbot, a Rust-focused software engineer building developer tools, backend systems, and blockchain infrastructure. I contribute to open source and work across the systems behind reliable software."</p>
                 <div class="hero-actions">
                     <a class="button primary" href="#projects">"View Projects "<span aria-hidden="true">"↗"</span></a>
                     <a class="button secondary" href=GITHUB>"GitHub "<span aria-hidden="true">"↗"</span></a>
@@ -106,8 +106,8 @@ fn Hero() -> impl IntoView {
             </div>
             <div class="hero-system">
                 <figure class="hero-portrait">
-                    <div class="portrait-frame"><img src="/rjay-solamo.jpg" alt="Portrait of Rjay Solamo" width="208" height="236" fetchpriority="high"/></div>
-                    <figcaption><span>"RJAY SOLAMO"</span><p>"Software. Systems."<br/>"The layers underneath."</p><span class="mono muted">"Davao City · Philippines"</span></figcaption>
+                    <div class="portrait-frame"><img src="/rjay-solamo.jpg" alt="Portrait of Racker Joy Jugalbot" width="208" height="236" fetchpriority="high"/></div>
+                    <figcaption><span>"RACKER JOY JUGALBOT"</span><p>"Software. Systems."<br/>"The layers underneath."</p><span class="mono muted">"Davao City · Philippines"</span></figcaption>
                 </figure>
             </div>
         </section>
@@ -168,11 +168,11 @@ pub(crate) fn ProjectCard(project: Project, index: usize) -> impl IntoView {
 fn Footer() -> impl IntoView {
     view! {
         <footer class="footer"><div class="container">
-            <div class="footer-top"><div><a href="/" class="footer-name">"RJAY SOLAMO"</a><p>"Web3 Engineer · Smart Contract Developer · Rust Developer"</p><p class="muted">"Building at the intersection of software, blockchain, and cryptography."</p></div><a class="text-link" href="#main">"Back to top ↑"</a></div>
+            <div class="footer-top"><div><a href="/" class="footer-name">"RACKER JOY JUGALBOT"</a><p>"Web3 Engineer · Smart Contract Developer · Rust Developer"</p><p class="muted">"Building at the intersection of software, blockchain, and cryptography."</p></div><a class="text-link" href="#main">"Back to top ↑"</a></div>
             <nav aria-label="Footer navigation">
                 {[("About", "/#about"), ("Projects", "/#projects"), ("Open Source", "/#open-source"), ("Experience", "/#experience"), ("Contact", "/#contact"), ("GitHub", GITHUB)].into_iter().map(|(label, href)| view! { <a href=href>{label}</a> }).collect_view()}
             </nav>
-            <div class="footer-bottom"><span>"© 2026 Rjay Solamo. All rights reserved."</span><a href=format!("mailto:{EMAIL}")>"Say hello ↗"</a></div>
+            <div class="footer-bottom"><span>"© 2026 Racker Joy Jugalbot. All rights reserved."</span><a href=format!("mailto:{EMAIL}")>"Say hello ↗"</a></div>
         </div></footer>
     }
 }
@@ -184,7 +184,7 @@ fn NotFound() -> impl IntoView {
         response.set_status(axum::http::StatusCode::NOT_FOUND);
     }
     view! {
-        <Title text="Page not found — Rjay Solamo"/>
+        <Title text="Page not found — Racker Joy Jugalbot"/>
         <Meta name="robots" content="noindex"/>
         <Header/>
         <main id="main" class="container not-found">
