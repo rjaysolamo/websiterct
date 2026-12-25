@@ -49,6 +49,39 @@ body { background:radial-gradient(ellipse at 78% 4%,rgba(187,217,162,.075),trans
 @media(max-width:980px) { .hero { min-height:auto;grid-template-columns:1fr;gap:48px; }.hero-system { max-width:720px; }.supporting-statement { gap:32px; } }
 @media(max-width:700px) { .container { width:calc(100% - 40px); }.hero { padding-top:70px;padding-bottom:70px; }.hero h1 { font-size:clamp(43px,12vw,68px); }.supporting-statement { grid-template-columns:1fr; }.section { padding-top:68px;padding-bottom:68px; }}
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important; } }
+
+/* Readability pass: raise small supporting text throughout the portfolio. */
+body { font-size:16px; }
+.eyebrow,.section-label { font-size:12px; }
+.wordmark { font-size:13px; }
+.wordmark small { font-size:10px; }
+.header nav { font-size:14px; }
+.hero-role { font-size:15px; }
+.hero-intro,.supporting-statement>p:last-child,.section-description { font-size:16px; }
+.location,.hero-portrait .muted { font-size:12px; }
+.hero-portrait figcaption>span:first-child { font-size:12px; }
+.button,.text-link { font-size:14px; }
+.tech-strip .mono { font-size:12px; }
+.tech { font-size:14px; }
+.status,.visual-top,.feature-label,.project-note,.tags span,.related-source { font-size:12px; }
+.project-description,.feature-list,.repository,.community-grid,.experience-row,.writing-row { font-size:15px; }
+.footer-top p,.footer nav,.footer-bottom { font-size:13px; }
+.small { font-size:13px; }
+.observer-header p,.observer-badge,.observer-toolbar,.observer button { font-size:11px; }
+.layer code,.layer-number,.architecture-caption,.crypto-examples .panel-header { font-size:11px; }
+@media(max-width:760px) {
+  .eyebrow,.section-label { font-size:11px; }
+  .wordmark { font-size:12px; }
+  .wordmark small { font-size:9px; }
+  .header nav { font-size:15px; }
+  .hero-role,.hero-intro,.supporting-statement>p:last-child,.section-description { font-size:15px; }
+  .location,.hero-portrait .muted { font-size:12px; }
+  .button,.text-link { font-size:13px; }
+  .tech-strip .mono { font-size:11px; }
+  .tech { font-size:13px; }
+  .visual-top,.footer-bottom { font-size:11px; }
+  .footer-top p,.footer nav { font-size:13px; }
+}
 "#);
     // A content version prevents browsers reusing CSS from an older deployment.
     let mut version = std::collections::hash_map::DefaultHasher::new();
