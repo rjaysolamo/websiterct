@@ -47,7 +47,7 @@ fn Header() -> impl IntoView {
             <div class="container nav-wrap">
                 <a href="/" class="wordmark" aria-label="Racker Joy Jugalbot home">
                     <span class="brand-icon" aria-hidden="true">"rs"<span>"."</span></span>
-                    <span>"RACKER JOY JUGALBOT"<small>"RUST / WEB3 ENGINEERING"</small></span>
+                    <span>"RACKER JOY JUGALBOT"<small>"RUST / SYSTEMS / INFRASTRUCTURE"</small></span>
                 </a>
                 <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="navigation"
                     aria-expanded=move || open.get().to_string()
@@ -55,7 +55,7 @@ fn Header() -> impl IntoView {
                     {move || if open.get() { "Close −" } else { "Menu +" }}
                 </button>
                 <nav id="navigation" class:open=move || open.get() aria-label="Main navigation">
-                    {[("About", "/#about"), ("Projects", "/#projects"), ("Open Source", "/#open-source"), ("Experience", "/#experience")]
+                    {[( "About", "/#about"), ("Projects", "/#projects"), ("Open Source", "/#open-source"), ("Experience", "/#experience")]
                     .into_iter().map(|(name, href)| view! {
                         <a href=href on:click=move |_| open.set(false)>{name}</a>
                     }).collect_view()}
@@ -71,10 +71,10 @@ fn Home() -> impl IntoView {
         #[cfg(feature = "hydrate")]
         Effect::new(|_| crate::motion::start());
     view! {
-        <Title text="Racker Joy Jugalbot — Rust Engineer & Open-Source Builder"/>
-        <Meta name="description" content="Racker Joy Jugalbot is a Rust engineer in Davao City, Philippines. Explore his personal software projects and open-source contributions."/>
-        <Meta property="og:title" content="Racker Joy Jugalbot — Software Engineer"/>
-        <Meta property="og:description" content="Personal projects and open-source contributions by Racker Joy Jugalbot."/>
+        <Title text="Racker Joy Jugalbot — Rust Systems & Infrastructure Engineer"/>
+        <Meta name="description" content="Racker Joy Jugalbot is a Rust Systems & Infrastructure Engineer in Davao City, Philippines, focused on backend systems, developer tooling, blockchain infrastructure, and open-source engineering."/>
+        <Meta property="og:title" content="Racker Joy Jugalbot — Rust Systems & Infrastructure Engineer"/>
+        <Meta property="og:description" content="Rust systems engineering, backend infrastructure, developer tooling, and selected open-source contributions."/>
         <Meta property="og:type" content="website"/>
         <Meta name="twitter:card" content="summary"/>
         <Header/>
@@ -95,12 +95,12 @@ fn Hero() -> impl IntoView {
     view! {
         <section class="hero container" aria-labelledby="hero-title">
             <div class="hero-copy katang-reveal">
-                <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>"OPEN TO OPPORTUNITIES"</p>
-                <p class="hero-role">"Rust Engineer / Open-Source Builder"</p>
+                <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>"OPEN TO ENGINEERING OPPORTUNITIES"</p>
+                <p class="hero-role">"Rust Systems & Infrastructure Engineer"</p>
                 <h1 id="hero-title">"Building Reliable"<br/>"Systems &"<br/><em>"Developer Tools."</em></h1>
-                <p class="hero-intro">"I’m Racker Joy Jugalbot, a Rust-focused software engineer building developer tools, backend systems, and blockchain infrastructure. I contribute to open source and work across the systems behind reliable software."</p>
+                <p class="hero-intro">"I’m Racker Joy Jugalbot, a Rust Systems & Infrastructure Engineer focused on backend systems, developer tooling, and blockchain infrastructure. I contribute to established open-source projects and care about correctness, maintainability, and production reliability."</p>
                 <div class="hero-actions">
-                    <a class="button primary" href="#projects">"View Projects "<span aria-hidden="true">"↗"</span></a>
+                    <a class="button primary" href="#projects">"View Engineering Work "<span aria-hidden="true">"↗"</span></a>
                     <a class="button secondary" href=GITHUB>"GitHub "<span aria-hidden="true">"↗"</span></a>
                     <a class="text-link" href="#contact">"Contact Me "<span aria-hidden="true">"→"</span></a>
                 </div>
@@ -114,11 +114,11 @@ fn Hero() -> impl IntoView {
             </div>
         </section>
         <div class="tech-strip"><div class="container"><span class="mono">"ENGINEERING TOOLKIT"</span>
-            {["Rust", "Solidity", "Axum", "Tokio", "EVM", "Cryptography"].into_iter().map(|technology| view! {
+            {["Rust", "Tokio", "Axum", "PostgreSQL", "Linux", "Docker", "Solana", "EVM"].into_iter().map(|technology| view! {
                 <span class="tech" class:rust-accent=technology == "Rust"><span aria-hidden="true">"◇ "</span>{technology}</span>
             }).collect_view()}
         </div></div>
-        <div class="container supporting-statement katang-reveal"><p>"I build software where "<span>"correctness, reliability,"</span>" and "<span>"maintainability"</span>" matter."</p><p>"My work spans Rust backend systems, developer tooling, blockchain infrastructure, and open-source engineering. I care about the layers beneath the abstractions: clear architecture, predictable behavior, tests, and production reliability."</p></div>
+        <div class="container supporting-statement katang-reveal"><p>"I build software where "<span>"correctness, reliability,"</span>" and "<span>"maintainability"</span>" matter."</p><p>"My work spans Rust backend systems, developer tooling, blockchain infrastructure, and open-source engineering. I focus on understanding systems deeply, finding root causes, making scoped improvements, and verifying behavior with tests."</p></div>
     }
 }
 
@@ -130,7 +130,7 @@ pub(crate) fn SectionHeading(
     id: &'static str,
 ) -> impl IntoView {
     view! {
-        <div class="eyebrow section-label"><span>{number}" /"</span>{label}</div>
+        <div class="eyebrow section-label"><span>{number}"/"</span>{label}</div>
         <h2 id=id>{title}</h2>
     }
 }
@@ -186,7 +186,7 @@ pub(crate) fn ProjectCard(project: Project, index: usize) -> impl IntoView {
 fn Footer() -> impl IntoView {
     view! {
         <footer class="footer"><div class="container">
-            <div class="footer-top"><div><a href="/" class="footer-name">"RACKER JOY JUGALBOT"</a><p>"Web3 Engineer · Smart Contract Developer · Rust Developer"</p><p class="muted">"Building at the intersection of software, blockchain, and cryptography."</p></div><a class="text-link" href="#main">"Back to top ↑"</a></div>
+            <div class="footer-top"><div><a href="/" class="footer-name">"RACKER JOY JUGALBOT"</a><p>"Rust Systems & Infrastructure Engineer"</p><p class="muted">"Backend engineering · Developer tooling · Blockchain infrastructure · Open source"</p></div><a class="text-link" href="#main">"Back to top ↑"</a></div>
             <nav aria-label="Footer navigation">
                 {[("About", "/#about"), ("Projects", "/#projects"), ("Open Source", "/#open-source"), ("Experience", "/#experience"), ("Contact", "/#contact"), ("GitHub", GITHUB)].into_iter().map(|(label, href)| view! { <a href=href>{label}</a> }).collect_view()}
             </nav>
